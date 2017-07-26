@@ -1,0 +1,40 @@
+* Files
+- PDF: [[https://drive.google.com/open?id=0B7jeKgvbVA4DdUI2c1lIMkYxalE][click here]]
+- Microsoft Project: [[https://drive.google.com/open?id=0B7jeKgvbVA4DR1BNWUR0WUxvYTQ][click here]]
+
+* Quick Overview
+
+- Kristy 
+- sprint2:  ID7.0.0 (login) , ID5.0.1 (view the contact information of AHAS staff)
+- sprint3: ID3.0.0 (add new medical history entry), ID3.0.1 (add a signature to end of medical entry),,ID5.0.0 (search for AHAS staff contact info),ID 3.0.4(patient followup)
+- sprint4: edit contact,  ID3.0.2(medical history entry auto finalized),  ID2.0.8 (view patient vaccination history),updates to med rec as per client meeting, finalized edit medical record, and view non editable. 
+- sprint 5- add technicians to contact types and rearrange ui to accomodate, split up scss style file for readability, cleanup any dead code within my previously claimed tasks, integrate null fixes that justin built us, make url names consistent, make summary required on medical record so that patient history component never contains only a date, make it so that login page is not accessible when logged in  . 
+
+
+- Marco
+- sprint2: ID1.1.1 (search client) ID1.0.1 (new client)
+- sprint3: ID1.1.0 (preview client info), ID2.0.4 (view patient history), ID2.0.5 (medication history), ID2.0.6 (lab result history), ID2.0.7(radio history)
+- sprint4: 2.0.6a (add lab result) 2.0.6b (view lab result) 2.0.7a (add radiography result) 2.0.7b (view radiography result) 1.1.0a (edit client information)
+- sprint5: make front-end form validation for new-client. make success pop-up message for new-client, edit-client, lab-result-upload, and radiography-upload. Make error messages for unsuccessful uploads. Either support, or prevent the user from uploading a pdf a a lab result/radiograph. Prevent the user from uploading invalid file types. When editing client, don't show line break characters in address fields (bug). 
+
+
+- Eric
+- sprint2: ID2.0.0, ID2.0.2 (patient creation/patient view)
+- sprint3: 1.1.2 (patient only search), ID3.0.3,  ID 3.0.5, ID3.0.6(side notes), ID 4.0.1( add scheduler)
+- sprint4: 2.0.10, 2.0.11(adding and viewing alerts), 2.0.3(add patient picture), 2.0.1(preventative care items due), ID4.0.0(view scheduler)
+- sprint5: editing and deleting appointments, editable patient, fixes and feedback
+
+
+- Justin
+- sprint2: ID2.0.0, ID2.0.2 (patient creation/patient view),ID7.0.0 (login)
+- sprint3: ID1.1.2 (patient only search), ID2.0.4 (view patient history), ID2.0.5 (medication history), ID2.0.6 (lab result history), ID2.0.7(radio history), ID3.0.0 (add new medical history entry), ID4.0.0  (med history), ID5.0.1 (view the contact information of AHAS staff)
+- sprint 4:  ID8.0.0 (I want to be able to invite users to create an account), ID8.0.1: I want to be able to delete users, sprint4: 2.0.6a (add lab result) 2.0.6b (view lab result), 2.0.10, 2.0.11(adding and viewing alerts)
+- sprint5: implement 8.0.0 series of admin functions, enahnce tests, bugfixes as needed
+
+
+- Mackenzie 
+- sprint2: ID1.1.1 (search client) ID1.0.1 (new client)
+- sprint3: ID1.1.0 (preview client info), ID2.0.8 (view patient vaccination history), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized), ID3.0.3, ID 3.0.4(side notes), ID 4.0.1
+- sprint4: ID8.1.0: I want to be able to add volunteers to the system, ID8.1.1: I want to be able to delete volunteers from our system, 2.0.7a (add radiography result) 2.0.7b (view radiography result) 1.1.0a (edit client information), 2.0.1(preventative care items due)
+- sprint5: make things editable, enahnce tests, bugfixes as needed
+
